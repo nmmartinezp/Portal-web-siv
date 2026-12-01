@@ -26,7 +26,7 @@ function NavBar({ children, className = "" }: NavBarProps) {
   }, []);
   return (
     <div
-      className={`max-lg:fixed max-lg:inset-0 max-lg:w-dvw max-lg:z-10 h-full w-full flex max-lg:flex-col justify-between max-lg:bg-[#131820d1] overflow-hidden scrollbar-none ${className} ${isOpen ? "max-lg:h-dvh max-lg:overflow-y-auto max-lg:overscroll-contain backdrop-blur-sm" : "max-lg:h-0"} transition-all duration-500 ease-in-out ${
+      className={`max-lg:fixed max-lg:inset-0 max-lg:w-dvw max-lg:z-10 h-full w-full flex max-lg:flex-col justify-between max-lg:bg-[#131820d1] overflow-hidden scrollbar-none ${className} ${isOpen ? "max-lg:h-dvh max-lg:overflow-y-auto max-lg:overscroll-contain max-lg:backdrop-blur-sm" : "max-lg:h-0"} transition-all duration-500 ease-in-out ${
         isScrolled
           ? "lg:bg-[#0000005e] lg:shadow-md lg:backdrop-blur-sm"
           : "lg:bg-transparent"
