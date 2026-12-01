@@ -32,7 +32,7 @@ function Hero({
             width={300}
             height={300}
             loading={"eager"}
-            className="absolute max-lg:hidden top-1/2 right-0 -translate-x-1/3 -translate-y-2/3 -rotate-20 brightness-95"
+            className="absolute w-auto h-auto max-lg:hidden top-1/2 right-0 -translate-x-1/3 -translate-y-2/3 -rotate-20 brightness-95"
           />
         )}
 
