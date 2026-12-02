@@ -42,27 +42,32 @@ export default function Page() {
           <div className="w-full [@media(min-height:1024px)]:md:h-[24dvh] [@media(min-height:1024px)]:md:px-16 md:h-[46dvh] px-4 md:px-28">
             <div className="w-full h-full grid grid-cols-12 gap-2 md:gap-6">
               {tpd.map((target) => (
-                <Card
-                  key={target.title + "-tgd"}
-                  imageSrc={target.imageSrc}
-                  imageAlt={target.imageAlt}
+                <div
+                  key={target.title + "-tgdc"}
                   className="max-md:h-[15dvh] col-span-12 md:col-span-4 scroll-reveal"
                 >
-                  <Card.Header
-                    icon={<target.icon className="md:w-11 md:h-11" />}
-                    title={target.title}
-                  />
-                  <Card.Content>{target.content}</Card.Content>
-                  <Card.Footer>
-                    <Link
-                      href={target.href}
-                      className="flex justify-start items-center gap-2 text-gray-200 hover:text-[#EA8522] max-md:text-xs"
-                    >
-                      <span className="">Ver mas</span>
-                      <ArrowRight size={18} />
-                    </Link>
-                  </Card.Footer>
-                </Card>
+                  <Card
+                    key={target.title + "-tgd"}
+                    imageSrc={target.imageSrc}
+                    imageAlt={target.imageAlt}
+                    className=""
+                  >
+                    <Card.Header
+                      icon={<target.icon className="md:w-11 md:h-11" />}
+                      title={target.title}
+                    />
+                    <Card.Content>{target.content}</Card.Content>
+                    <Card.Footer>
+                      <Link
+                        href={target.href}
+                        className="flex justify-start items-center gap-2 text-gray-200 hover:text-[#EA8522] max-md:text-xs"
+                      >
+                        <span className="">Ver mas</span>
+                        <ArrowRight size={18} />
+                      </Link>
+                    </Card.Footer>
+                  </Card>
+                </div>
               ))}
             </div>
           </div>
