@@ -21,7 +21,7 @@ function CardSuggestion({
 }) {
   return (
     <div
-      className={`w-full h-full flex flex-col items-start justify-center ${className}`}
+      className={`w-full h-full flex flex-col items-start justify-center md:justify-start ${className}`}
     >
       <Link
         href={href}
